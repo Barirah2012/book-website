@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BookVerse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>📚 BookVerse</h1>
+    <input type="text" id="searchInput" placeholder="Search books..." onkeyup="searchBooks()">
+</header>
+
+<nav>
+    <button onclick="filterBooks('all')">All</button>
+    <button onclick="filterBooks('Fantasy')">Fantasy</button>
+    <button onclick="filterBooks('Horror')">Horror</button>
+    <button onclick="filterBooks('Romance')">Romance</button>
+    <button onclick="filterBooks('Mystery')">Mystery</button>
+    <button onclick="filterBooks('Sci-Fi')">Sci-Fi</button>
+</nav>
+
+<section class="hero">
+    <h2>Find Your Next Favorite Book</h2>
+    <p>Explore top books from every genre</p>
+</section>
+
+<div id="booksContainer" class="books-container"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
